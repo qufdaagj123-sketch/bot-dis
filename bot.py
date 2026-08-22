@@ -95,4 +95,4 @@ async def on_message(message):
         return
 
 # Cấu hình Discord Bot Token của bạn
-bot.run('MTU0MDc5MzM0MjQ0MTI5MTkxNw.GsFV7z.QImT6tv-HH9wDyEVpmi7dQbCsrX1BxVvTDRUzE')
+bot.run('MTU0MDc5MzM0MjQ0MTI5MTkxNw.G9_JI7.UtlDkyhB9WqfjfVSP5cZqGj3a9_k4NckNUyDnU')
